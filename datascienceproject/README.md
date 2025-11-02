@@ -26,9 +26,9 @@ The program displays a bar chart of poverty rates for 2024.
 📈 Output
 A bar chart showing countries with the lowest poverty rates.
 
-(Optional) Saved chart: poverty_chart.png
 
 ✨by Nikitha K
     Keerthana R
     Lavanya PA
 For college Mini Project Submission
+
